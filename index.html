@@ -1,0 +1,268 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Showcase | Small Business Solutions</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.5/swiper-bundle.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>E-Commerce Product Showcase</h1>
+            <p>Beautifully display your products with easy filtering and detailed modal views</p>
+        </div>
+        <div class="cart-icon" id="cartIcon">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-count">0</span>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">All Products</button>
+            <button class="filter-btn" data-filter="electronics">Electronics</button>
+            <button class="filter-btn" data-filter="clothing">Clothing</button>
+            <button class="filter-btn" data-filter="home">Home & Kitchen</button>
+            <button class="filter-btn" data-filter="accessories">Accessories</button>
+        </div>
+
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card" data-category="electronics">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8aGVhZHBob25lc3xlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=500&q=60" alt="Wireless Headphones">
+                    <span class="product-category">Electronics</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Premium Wireless Headphones</h3>
+                    <p class="product-description">Noise-cancelling wireless headphones with 30-hour battery life.</p>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span>(128)</span>
+                    </div>
+                    <div class="product-price">₹1499</div>
+                    <div class="product-actions">
+                        <button class="view-btn" data-product="1">View Details</button>
+                        <button class="cart-btn" data-product="1">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+           <div class="product-card" data-category="clothing">
+    <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1552374196-c4e7ffc6e126?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8dCUyMHNoaXJ0fGVufDB8fDB8fHww&auto=format&fit=crop&w=500&q=60" alt="Organic Cotton T-Shirt">
+        <span class="product-category">Clothing</span>
+    </div>
+    <div class="product-info">
+        <h3 class="product-name">Organic Cotton T-Shirt</h3>
+        <p class="product-description">Comfortable and sustainable t-shirt made from 100% organic cotton.</p>
+        <div class="product-rating">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="far fa-star"></i>
+            <span>(64)</span>
+        </div>
+        <div class="product-price">₹2,999</div>
+        <div class="product-actions">
+            <button class="view-btn" data-product="2">View Details</button>
+            <button class="cart-btn" data-product="2">Add to Cart</button>
+        </div>
+    </div>     
+</div>
+        <!-- Product 3 -->
+            <div class="product-card" data-category="home">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8c291cmNlciUyMHBvdHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=500&q=60" alt="Ceramic Pour Over Coffee Maker">
+                    <span class="product-category">Home</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Ceramic Pour Over Coffee Maker</h3>
+                    <p class="product-description">Handcrafted ceramic coffee maker for the perfect brew every time.</p>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(92)</span>
+                    </div>
+                    <div class="product-price">₹1999</div>
+                    <div class="product-actions">
+                        <button class="view-btn" data-product="3">View Details</button>
+                        <button class="cart-btn" data-product="3">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card" data-category="accessories">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YmFnfGVufDB8fDB8fHww&auto=format&fit=crop&w=500&q=60" alt="Leather Backpack">
+                    <span class="product-category">Accessories</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Vintage Leather Backpack</h3>
+                    <p class="product-description">Durable and stylish leather backpack with multiple compartments.</p>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span>(57)</span>
+                    </div>
+                    <div class="product-price">₹899</div>
+                    <div class="product-actions">
+                        <button class="view-btn" data-product="4">View Details</button>
+                        <button class="cart-btn" data-product="4">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card" data-category="electronics">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fHNtYXJ0JTIwd2F0Y2h8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&w=500&q=60" alt="Smart Watch">
+                    <span class="product-category">Electronics</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Fitness Smart Watch</h3>
+                    <p class="product-description">Track your health and stay connected with this feature-packed smartwatch.</p>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <span>(231)</span>
+                    </div>
+                    <div class="product-price">₹1599</div>
+                    <div class="product-actions">
+                        <button class="view-btn" data-product="5">View Details</button>
+                        <button class="cart-btn" data-product="5">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card" data-category="home">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTd8fGxhbXB8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&w=500&q=60" alt="Desk Lamp">
+                    <span class="product-category">Home</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Modern LED Desk Lamp</h3>
+                    <p class="product-description">Adjustable desk lamp with touch controls and multiple brightness levels.</p>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <i class="far fa-star"></i>
+                        <span>(43)</span>
+                    </div>
+                    <div class="product-price">₹499</div>
+                    <div class="product-actions">
+                        <button class="view-btn" data-product="6">View Details</button>
+                        <button class="cart-btn" data-product="6">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Modal -->
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <div class="modal-top">
+                    <div class="modal-image">
+                        <img id="modalImg" src="" alt="Product Image">
+                    </div>
+                    <div class="modal-details">
+                        <h2 id="modalTitle"></h2>
+                        <div class="modal-rating" id="modalRating"></div>
+                        <div class="modal-price" id="modalPrice"></div>
+                        <p class="modal-description" id="modalDescription"></p>
+                        <ul class="modal-features" id="modalFeatures"></ul>
+                        
+                        <div class="quantity-selector">
+                            <button class="quantity-btn" id="decreaseQty">-</button>
+                            <input type="number" id="productQty" class="quantity-input" value="1" min="1">
+                            <button class="quantity-btn" id="increaseQty">+</button>
+                        </div>
+                        
+                        <button class="add-to-cart" id="modalAddToCart">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="reviews-section">
+                    <h3>Customer Reviews</h3>
+                    <div id="reviewsContainer"></div>
+                    
+                    <div class="review-form">
+                        <h4>Add Your Review</h4>
+                        <div class="form-group">
+                            <label for="reviewerName">Your Name</label>
+                            <input type="text" id="reviewerName" placeholder="Enter your name">
+                        </div>
+                        <div class="form-group">
+                            <label for="reviewRating">Rating</label>
+                            <select id="reviewRating">
+                                <option value="5">5 Stars</option>
+                                <option value="4">4 Stars</option>
+                                <option value="3">3 Stars</option>
+                                <option value="2">2 Stars</option>
+                                <option value="1">1 Star</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="reviewText">Your Review</label>
+                            <textarea id="reviewText" placeholder="Share your experience with this product"></textarea>
+                        </div>
+                        <button class="submit-review" id="submitReview">Submit Review</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items will be added here dynamically -->
+        </div>
+        <div class="cart-total" id="cartTotal">Total: $0.00</div>
+        <button class="checkout-btn">Proceed to Checkout</button>
+    </div>
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 E-Commerce Product Showcase. Designed for small businesses.</p>
+        </div>
+    </footer>
+
+    <script src="script.js">
+        
+    </script>
+</body>
+</html>   
